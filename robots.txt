@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://tanmayjoshi07.github.io/sitemap.xml
